@@ -14,11 +14,11 @@ build:
 
 ## test the project, defaulting to the current year/day
 test: build
-	@stack test adventofcode$(year) --allow-different-user
+	@stack test adventofcode$(year)
 
 ## test the project, reloading when files change
 test-watch: build
-	@stack test adventofcode$(year) --file-watch --allow-different-user
+	@stack test adventofcode$(year) --file-watch
 
 ## run and submit the solution
 solve:

@@ -1,4 +1,8 @@
 {
     "editor.tabSize": 2,
     "makefile.configureOnOpen": false
+    "haskell.manageHLS": "PATH",
+    "haskell.serverEnvironment": {
+        "PATH": "/Users/lockhart/.ghcup/bin:/Users/lockhart/.local/share/mise/shims:/usr/bin:/bin"
+    }
 }
