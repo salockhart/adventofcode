@@ -9,6 +9,7 @@ packages:
   - adventofcode2023
   - adventofcode2024
   - adventofcode2025
+  - adventofcode2026
 
 extra-deps:
   - PSQueue-1.2.0
